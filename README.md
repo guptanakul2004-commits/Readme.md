@@ -1,5 +1,8 @@
 <h1 align="center">Hi 👋, I'm Nakul Gupta</h1>
-<h3 align="center">Final Year MCA Student | Full Stack Developer | AI & ML Enthusiast</h3>
+
+<h3 align="center">
+Final Year MCA Student | Full Stack Developer | AI & ML Enthusiast
+</h3>
 
 ---
 
@@ -7,77 +10,111 @@
 
 - 🎓 Final Year MCA Student
 - 💻 Full Stack Developer with Python & Java
-- 🌱 Currently exploring **Machine Learning** and **Data Analytics**
-- ⚡ Passionate about building scalable web applications and AI-based solutions
-- 📚 Hobbies: Reading Books & Exploring New Technologies
+- 🌱 Exploring Machine Learning & Data Analytics
+- ⚡ Passionate about AI and Modern Web Technologies
+- 📚 Love Reading Books & Exploring New Technologies
 
 ---
 
-## 🛠️ Tech Stack
+# 💻 Tech Stack
 
-### 💻 Languages
-- Python
-- Java
-- JavaScript
+<div align="center">
 
-### 🌐 Frontend
-- React.js
-- HTML5
-- CSS3
-- Bootstrap
+<table>
+<tr>
 
-### ⚙️ Backend
-- Spring Boot
-- Node.js
-- REST APIs
+<td align="center" width="120">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="55"/><br>
+<b>Python</b>
+</td>
 
-### 🗄️ Databases
-- MongoDB
-- MySQL
+<td align="center" width="120">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="55"/><br>
+<b>Java</b>
+</td>
 
-### 🤖 AI / ML
-- Gemini API
-- Machine Learning Basics
-- Data Analytics
+<td align="center" width="120">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="55"/><br>
+<b>React</b>
+</td>
+
+<td align="center" width="120">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="55"/><br>
+<b>JavaScript</b>
+</td>
+
+</tr>
+
+<tr>
+
+<td align="center" width="120">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" width="55"/><br>
+<b>Spring Boot</b>
+</td>
+
+<td align="center" width="120">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" width="55"/><br>
+<b>MongoDB</b>
+</td>
+
+<td align="center" width="120">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="55"/><br>
+<b>MySQL</b>
+</td>
+
+<td align="center" width="120">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="55"/><br>
+<b>Git</b>
+</td>
+
+</tr>
+
+</table>
+
+</div>
 
 ---
 
-## 📌 Projects
+# 📌 Projects
 
 ### 🏆 Sports Website
-A responsive sports platform with dynamic content and modern UI.
+Responsive sports platform with modern UI and dynamic features.
 
 ### 🤖 AI Chat Bot using Gemini API
-An intelligent chatbot integrated with Gemini API for AI-powered conversations.
+AI-powered chatbot using Gemini API for smart conversations.
 
 ---
 
-## 📈 GitHub Stats
+# 📊 GitHub Stats
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight" alt="stats" />
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight" alt="streak" />
-</p>
+<img height="170em" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight"/>
+
+<img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight"/>
+
+</div>
 
 ---
 
-## 🌐 Connect With Me
+# 🌐 Connect With Me
 
-<p align="left">
-<a href="[https://linkedin.com/in/YOUR_LINKEDIN](https://www.linkedin.com/in/nakul-gupta-17a931260/?skipRedirect=true)" target="blank">
-<img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/linkedin.svg" alt="linkedin" height="30" width="40" />
+<div align="center">
+
+<a href="https://github.com/YOUR_USERNAME">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="45"/>
 </a>
 
-<a href="https://github.com/YOUR_USERNAME" target="blank">
-<img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/github.svg" alt="github" height="30" width="40" />
+<a href="https://www.linkedin.com/in/nakul-gupta-17a931260/?skipRedirect=true">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="45"/>
 </a>
-</p>
+
+</div>
 
 ---
 
-## ✨ Quote
+<div align="center">
 
-> “Code, Learn, Build, Repeat 🚀”
+### ✨ "Code • Learn • Build • Repeat 🚀"
+
+</div>
