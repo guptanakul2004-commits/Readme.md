@@ -24,6 +24,7 @@ Building data-driven applications, AI solutions and modern web technologies 🚀
 * 🎓 MCA Graduate from Bundelkhand University, Jhansi
 * 📊 Data Analyst passionate about transforming data into actionable business insights
 * 🐍 Python Developer focused on backend development, automation and data analytics
+* ☕ Java Developer with knowledge of object-oriented and backend development
 * ⚡ Building REST APIs and backend applications using FastAPI, Node.js and Express.js
 * 🌐 Interested in modern full-stack web development using React and JavaScript
 * 🤖 Exploring Artificial Intelligence, Machine Learning and Generative AI
@@ -36,17 +37,19 @@ Building data-driven applications, AI solutions and modern web technologies 🚀
 
 # 💻 Tech Stack
 
-## 🐍 Programming Languages
+## 👨‍💻 Programming Languages
 
 <div align="center">
 
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="55"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="55"/>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="55"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="55"/>
 
 </div>
 
 <p align="center">
-Python • JavaScript
+Python • Java • JavaScript • SQL
 </p>
 
 ---
@@ -58,11 +61,12 @@ Python • JavaScript
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" width="55"/>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="55"/>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" width="55"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" width="55"/>
 
 </div>
 
 <p align="center">
-FastAPI • Node.js • Express.js • REST APIs • API Integration • CRUD • JSON • HTTP
+FastAPI • Node.js • Express.js • Spring Boot • REST APIs • API Integration • CRUD • JSON • HTTP
 </p>
 
 ---
@@ -157,6 +161,7 @@ Power BI • Advanced Excel • SQL • Pandas • NumPy • Matplotlib • Seab
 * ⚡ FastAPI
 * 🌐 REST API Development
 * 🟢 Node.js / Express.js
+* ☕ Spring Boot
 * 🔗 API Integration
 * 🤖 Gemini API
 * 📦 JSON
@@ -175,13 +180,14 @@ Power BI • Advanced Excel • SQL • Pandas • NumPy • Matplotlib • Seab
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="50"/>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="50"/>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="50"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/intellij/intellij-original.svg" width="50"/>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg" width="50"/>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" width="50"/>
 
 </div>
 
 <p align="center">
-Git • GitHub • Docker • VS Code • Postman • Jupyter Notebook
+Git • GitHub • Docker • VS Code • IntelliJ IDEA • Postman • Jupyter Notebook
 </p>
 
 ---
@@ -295,6 +301,10 @@ Git • GitHub • Docker • VS Code • Postman • Jupyter Notebook
 ### 🤖 Artificial Intelligence
 
 **AI/ML Engineer • AI Application Developer • Generative AI**
+
+### 🌐 Full-Stack Development
+
+**Python Backend • FastAPI • Node.js • React**
 
 </div>
 
