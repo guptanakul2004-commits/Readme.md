@@ -42,13 +42,11 @@ Building data-driven applications, AI solutions and modern web technologies 🚀
 
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="55"/>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="55"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" width="55"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" width="55"/>
 
 </div>
 
 <p align="center">
-Python • JavaScript • C • C++
+Python • JavaScript
 </p>
 
 ---
@@ -237,7 +235,7 @@ Git • GitHub • Docker • VS Code • Postman • Jupyter Notebook
 * 📉 Created financial data visualizations
 * 🔗 Integrated APIs for market data
 * 📊 Studied market patterns and performance
-* 💡 Generated data-driven financial insights
+* 💡 Generated data-driven insights
 
 ---
 
